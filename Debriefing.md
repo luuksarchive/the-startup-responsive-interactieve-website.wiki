@@ -12,18 +12,18 @@
 9. Relaties
 
 ## Contactgegevens
-Directeur
-[Naam]
+Directeur\
+[Naam]\
 [Email]
 
-Contactpersoon
-Declan Rek
+Contactpersoon\
+Declan Rek\
 [Email]
 
-Datum aanvraag
+Datum aanvraag\
 09 januari 2023
 
-Datum oplevering
+Datum oplevering\
 26 januari 2023
 
 ## Achtergrond
