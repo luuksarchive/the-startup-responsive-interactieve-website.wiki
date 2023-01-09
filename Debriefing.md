@@ -54,7 +54,7 @@ Voor de opdracht is er 49 uur beschikbaar gesteld. Dit zijn 7 dagen van 7 uur.
 Voor deze opdracht wordt gebruik gemaakt van vanilla HTML, CSS & JavaScript. De opdracht wordt eerst op mobiel gemaakt en daarna wordt het beeld aangepast naar andere scherm formaten. 
 
 ## Gebruikers
-Klanten en bezoekers
+Deze pagina is gericht naar klanten en bezoekers. Zij moeten hier worden geïnformeerd over de mijlpalen van de afgelopen 10 jaar en de visie van de toekomst. 
 
 ## Relaties
 ***
