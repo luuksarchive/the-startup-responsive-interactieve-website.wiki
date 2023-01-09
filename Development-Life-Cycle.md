@@ -1,6 +1,6 @@
 # Development Life Cycle
 
-## 🔎 Analyse {#analyse}
+## 🔎 Analyse
 ***
 
 ## ✏️ Ontwerp
