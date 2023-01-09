@@ -12,13 +12,12 @@
 9. Relaties
 
 ## Contactgegevens
-Directeur\
-[Naam]\
-[Email]
-
-Contactpersoon\
+Contactpersonen\
 Declan Rek\
-[Email]
+declan@voorhoede.nl
+
+Victor Zumpolle\
+victor@voorhoede.nl
 
 Datum aanvraag\
 09 januari 2023
@@ -30,10 +29,10 @@ Datum oplevering\
 De Voorhoede is een digital agency die website en apps bouwt voor blije bezoekers. Zij maken web apps, websites, prototypes, tools, integraties. Ze onderzoeken en adviseren, helpen en sturen. Ze bouwen, testen, evalueren, trainen, coachen, leiden. Ze geven kennis, expertise, enthousiasme en oogsten vooral bewondering.
 
 ## Opdracht
-***
+Als klant van De Voorhoede wil ik een tijdlijn van de afgelopen 10 jaar kunnen zien. Ik wil De Voorhoede een persoonlijke felicitatie kunnen sturen.
 
 ## Aanleiding
-***
+De Voorhoede bestaat sinds kort 10 jaar. Dit willen zij vieren mede door middel van een pagina waarin ze samen vatten wat hoe de afgelopen 10 jaar is gegaan en wat hun visie is voor de toekomst.
 
 ## Doelstelling
 ***
@@ -55,7 +54,7 @@ Voor de opdracht is er 49 uur beschikbaar gesteld. Dit zijn 7 dagen van 7 uur.
 Voor deze opdracht wordt gebruik gemaakt van vanilla HTML, CSS & JavaScript. De opdracht wordt eerst op mobiel gemaakt en daarna wordt het beeld aangepast naar andere scherm formaten. 
 
 ## Gebruikers
-***
+Klanten en bezoekers+
 
 ## Relaties
 ***
