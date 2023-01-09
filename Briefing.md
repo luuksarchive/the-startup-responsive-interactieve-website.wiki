@@ -9,4 +9,4 @@
 ## Opmerkingen
 - Datum oplevering 26 januari 2023.
 - Alleen vanilla HTML, CSS & JavaScript.
-- Budget van 63 uur.
+- Budget van 56 uur.
