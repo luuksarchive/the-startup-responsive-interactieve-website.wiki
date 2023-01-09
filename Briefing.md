@@ -3,6 +3,7 @@
 ## Vragen
 - Naam en email directeur?
 - Naam en email contactpersoon?
+- Andere contact mogelijkheden?
 - De opdracht?
 - Huisstijl/Styleguide?
 - Gebruikers/doelgroep?
