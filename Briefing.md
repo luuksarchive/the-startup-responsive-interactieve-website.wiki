@@ -5,7 +5,6 @@
 - Naam en email contactpersoon?
 - De opdracht?
 - Huisstijl/Styleguide?
-- 
 
 ## Opmerkingen
 - Datum oplevering 26 januari 2023.
