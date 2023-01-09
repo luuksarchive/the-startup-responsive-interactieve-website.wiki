@@ -1,16 +1,16 @@
 # Development Life Cycle
 
-## Analyse
+## 🔎 Analyse
 ***
 
-## Ontwerpen
+## ✏️ Ontwerpen
 ***
 
-## Bouw
+## 🏗️ Bouw
 ***
 
-## Integratie
+## 🌍 Integratie
 ***
 
-## Testen
+## 🧪Testen
 ***
