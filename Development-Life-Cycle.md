@@ -3,7 +3,7 @@
 ## 🔎 Analyse
 ***
 
-## ✏️ Ontwerpen
+## ✏️ Ontwerp
 ***
 
 ## 🏗️ Bouw
@@ -12,5 +12,5 @@
 ## 🌍 Integratie
 ***
 
-## 🧪 Testen
+## 🧪 Test
 ***
