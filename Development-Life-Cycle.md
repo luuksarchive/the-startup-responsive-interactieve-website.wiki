@@ -1,6 +1,6 @@
 # Development Life Cycle
 
-## <a name="analyse"></a> 🔎 Analyse
+## 🔎 Analyse {#analyse}
 ***
 
 ## ✏️ Ontwerp
