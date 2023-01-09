@@ -27,7 +27,7 @@ Datum oplevering\
 26 januari 2023
 
 ## Achtergrond
-De Voorhoede is een digital agency die website en apps bouwt voor blije bezoekers. Zij maken web apps, websites, prototypes, tools, integraties. Ze onderzoeken en adviseren, helpen en sturen. Ze bouwen, testen, evalueren, trainen, coachen, leiden. Ze geven kennis, expertise, enthousiasme enn oogsten vooral bewondering.
+De Voorhoede is een digital agency die website en apps bouwt voor blije bezoekers. Zij maken web apps, websites, prototypes, tools, integraties. Ze onderzoeken en adviseren, helpen en sturen. Ze bouwen, testen, evalueren, trainen, coachen, leiden. Ze geven kennis, expertise, enthousiasme en oogsten vooral bewondering.
 
 ## Opdracht
 ***
