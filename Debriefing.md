@@ -42,7 +42,7 @@ De Voorhoede is een digital agency die website en apps bouwt voor blije bezoeker
 ***
 
 ## Voorwaarden
-***
+* Alleen vanilla HTML, CSS & JavaScript.
 
 ## Gebruikers
 ***
