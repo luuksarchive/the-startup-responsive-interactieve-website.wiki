@@ -1,7 +1,9 @@
 # Briefing
 
 ## Vragen
-* Naam contactpersoon?
+- Naam en email directeur
+- Naam en email contactpersoon
+- De opdracht?
 
-* De opdracht?
 ## Opmerkingen
+- Datum oplevering 26 januari 2023
