@@ -54,7 +54,7 @@ Voor de opdracht is er 49 uur beschikbaar gesteld. Dit zijn 7 dagen van 7 uur.
 Voor deze opdracht wordt gebruik gemaakt van vanilla HTML, CSS & JavaScript. De opdracht wordt eerst op mobiel gemaakt en daarna wordt het beeld aangepast naar andere scherm formaten. 
 
 ## Gebruikers
-Klanten en bezoekers+
+Klanten en bezoekers
 
 ## Relaties
 ***
