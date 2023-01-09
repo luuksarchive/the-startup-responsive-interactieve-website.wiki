@@ -42,11 +42,17 @@ De Voorhoede is een digital agency die website en apps bouwt voor blije bezoeker
 ***
 
 ## Voorwaarden
+### Uitsluitingen
+Voor deze opdracht wordt alleen gebruik gemaakt van vanilla HTML, CSS & JavaScript.
+
+### Planning
+In de eerste week worden er ontwerpen gemaakt en een prototype gerealiseerd. Eerst worden er schetsen gemaakt. Als er een definitieve schets is, dan wordt die schets nagemaakt in Figma. Als de prototype in Figma klaar is, dan wordt de pagina geprogrammeerd. De vrijdag in die week wordt het resultaat getest en word de feedback genoteerd. De laatste twee weken blijven we verbeteren en testen tot het resultaat voldoet aan de criteria.
+
 ### Budget
 Voor de opdracht is er 49 uur beschikbaar gesteld. Dit zijn 7 dagen van 7 uur.
 
 ### Technieken & Expertise
-Voor deze opdracht wordt alleen gebruik gemaakt van vanilla HTML, CSS & JavaScript.
+Voor deze opdracht wordt gebruik gemaakt van vanilla HTML, CSS & JavaScript. De opdracht wordt eerst op mobiel gemaakt en daarna wordt het beeld aangepast naar andere scherm formaten. 
 
 ## Gebruikers
 ***
