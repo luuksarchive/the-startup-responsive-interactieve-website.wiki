@@ -50,7 +50,7 @@ In de eerste week worden er ontwerpen gemaakt en een prototype gerealiseerd. Eer
 ### Budget
 Voor de opdracht is er 49 uur beschikbaar gesteld. Dit zijn 7 dagen van 7 uur.
 
-### Technieken & Expertise
+### Technieken & Expertises
 Voor deze opdracht wordt gebruik gemaakt van vanilla HTML, CSS & JavaScript. De opdracht wordt eerst op mobiel gemaakt en daarna wordt het beeld aangepast naar andere scherm formaten. 
 
 ## Gebruikers
