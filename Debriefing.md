@@ -43,7 +43,7 @@ De Voorhoede is een digital agency die website en apps bouwt voor blije bezoeker
 
 ## Voorwaarden
 ### Budget
-Voor de opdracht is er 63 uur beschikbaar gesteld. Dit zijn 9 dagen van 7 uur.
+Voor de opdracht is er 49 uur beschikbaar gesteld. Dit zijn 7 dagen van 7 uur.
 
 ### Technieken & Expertise
 Voor deze opdracht wordt alleen gebruik gemaakt van vanilla HTML, CSS & JavaScript.
