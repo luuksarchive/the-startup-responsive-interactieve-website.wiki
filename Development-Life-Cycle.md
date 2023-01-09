@@ -1,6 +1,6 @@
 # Development Life Cycle
 
-## Inhoud
+## 📦 Inhoud
 1. Analyse
 2. Ontwerp
 3. Bouw
