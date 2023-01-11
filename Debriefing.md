@@ -35,10 +35,10 @@ Als klant van De Voorhoede wil ik een tijdlijn van de afgelopen 10 jaar kunnen z
 De Voorhoede bestaat sinds kort 10 jaar. Dit willen zij vieren mede door middel van een pagina waarin ze samen vatten wat hoe de afgelopen 10 jaar is gegaan en wat hun visie is voor de toekomst.
 
 ## Doelstelling
-***
+De pagina moet toegankelijk zijn voor alle schermgroottes. De HTML moet semantisch goed in elkaar zitten, zodat het accessible is voor screenreaders en andere hulptools.
 
 ## Oplevering
-***
+Wij leveren een pagina voor het 10 jarig bestaan volgens het Figma ontwerp.
 
 ## Voorwaarden
 ### Uitsluitingen
