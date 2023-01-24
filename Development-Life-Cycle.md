@@ -8,7 +8,7 @@
 5. Testen
 
 ## 🔎 Analyse
-De Voorhoede bestaat 10 jaar hoeeerrrraaaaaa!!!🥳🎉. Hierom willen zij een pagina waarin zij highlights van de afgelopen 10 jaar kunnen laten zien aan klanten en bezoeker. Zij willen dat de klanten en bezoekers door middel van een formulier felicitaties en leuke berichten kunnen versturen. Deze berichten worden getoond onder het formulier. Er is een Figma bestand met het ontwerp.
+De Voorhoede bestaat 10 jaar hoeeerrrraaaaaa!!!🥳🎉. Hierom willen zij een pagina waarin zij highlights van de afgelopen 10 jaar kunnen laten zien aan klanten en bezoekers. Zij willen dat de klanten en bezoekers door middel van een formulier felicitaties en leuke berichten kunnen versturen. Deze berichten worden getoond onder het formulier. Er is een Figma bestand met het ontwerp.
 
 ## ✏️ Ontwerp
 <img src="https://user-images.githubusercontent.com/47314813/212280999-aaf14d7c-d3de-4d10-ac3e-28722e4c822b.jpg" width="25%">
