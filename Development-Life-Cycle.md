@@ -22,7 +22,7 @@ De Voorhoede bestaat 10 jaar hoeeerrrraaaaaa!!!🥳🎉. Hierom willen zij een p
 ***
 
 ## 🌍 Integratie
-De website staat live in GitHub Pages.
+De app staat online in Github. Voor de app is er Github pages aan gezet. Als code wordt gepusht in de main branch zal Github deze door middel van een action online zetten.
 
 ## 🧪 Test
 ***
