@@ -3,6 +3,6 @@
 👋👋 Welkom! In de Wiki van De Voorhoede
 
 ## 📦 Inhoud
-- [Briefing]()
-- [Debriefing]()
-- [Development Life Cycle]()
+- [Briefing](https://github.com/luukbrauckmann/the-startup-responsive-interactieve-website/wiki/Briefing)
+- [Debriefing](https://github.com/luukbrauckmann/the-startup-responsive-interactieve-website/wiki/Debriefing)
+- [Development Life Cycle](https://github.com/luukbrauckmann/the-startup-responsive-interactieve-website/wiki/Development-Life-Cycle)
