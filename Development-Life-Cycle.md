@@ -19,7 +19,7 @@ De Voorhoede bestaat 10 jaar hoeeerrrraaaaaa!!!🥳🎉. Hierom willen zij een p
 <img src="https://user-images.githubusercontent.com/47314813/212281014-5b8c088c-7021-4d01-8a74-fa64ee3d9a8c.jpg" width="25%">
 
 ## 🏗️ Bouw
-***
+De app wordt gebouwd in HTML, CSS & JavaScript. Er wordt via een JSON bestand data toegevoegd aan de applicatie.
 
 ## 🌍 Integratie
 De app staat online in Github. Voor de app is er Github pages aan gezet. Als code wordt gepusht in de main branch zal Github deze door middel van een action online zetten.
