@@ -1,14 +1,16 @@
-# 📦 Inhoud
+# Development Life Cycle
+
+## 📦 Inhoud
 1. Analyse
 2. Ontwerp
 3. Bouw
 4. Integratie
 5. Testen
 
-# 🔎 Analyse
+## 🔎 Analyse
 ***
 
-# ✏️ Ontwerp
+## ✏️ Ontwerp
 ![unnamed (6)](https://user-images.githubusercontent.com/47314813/212280999-aaf14d7c-d3de-4d10-ac3e-28722e4c822b.jpg)
 ![unnamed (5)](https://user-images.githubusercontent.com/47314813/212281003-e3c19f3e-90a1-457a-97ae-87235e500652.jpg)
 ![unnamed (4)](https://user-images.githubusercontent.com/47314813/212281006-c3d7c785-7b44-4c6d-90b1-2c1ca51da7dc.jpg)
@@ -16,11 +18,11 @@
 ![unnamed (2)](https://user-images.githubusercontent.com/47314813/212281010-2b9bd4b3-f81c-43ab-ac4f-19bc9a76f45a.jpg)
 ![unnamed (1)](https://user-images.githubusercontent.com/47314813/212281014-5b8c088c-7021-4d01-8a74-fa64ee3d9a8c.jpg)
 
-# 🏗️ Bouw
+## 🏗️ Bouw
 ***
 
-# 🌍 Integratie
+## 🌍 Integratie
 ***
 
-# 🧪 Test
+## 🧪 Test
 ***
