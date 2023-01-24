@@ -22,7 +22,7 @@ De Voorhoede bestaat 10 jaar hoeeerrrraaaaaa!!!🥳🎉. Hierom willen zij een p
 ***
 
 ## 🌍 Integratie
-De website wordt live gezet in GitHub Pages.
+De website staat live in GitHub Pages.
 
 ## 🧪 Test
 ***
