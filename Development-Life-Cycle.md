@@ -3,11 +3,23 @@
 
 <h2 id="inhoud">📦 Inhoud</h2>
 
-1. Analyse
-2. Ontwerp
-3. Bouw
-4. Integratie
-5. Testen
+<ol>
+  <li>
+    <a href="#analyse">🔎 Analyse</a>
+  </li>
+  <li>
+    <a href="#ontwerp">✏️ Ontwerp</a>
+  </li>
+  <li>
+    <a href="#bouw">🏗️ Bouw</a>
+  </li>
+  <li>
+    <a href="#integratie">🌍 Integratie</a>
+  </li>
+  <li>
+    <a href="#test">🧪 Test</a>
+  </li>
+</ol>
 
 
 <h2 id="analyse">🔎 Analyse</h2>
