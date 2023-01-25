@@ -5,19 +5,19 @@
 
 <ol>
   <li>
-    <a href="#analyse">🔎 Analyse</a>
+    <a href="#analyse">Analyse</a>
   </li>
   <li>
-    <a href="#ontwerp">✏️ Ontwerp</a>
+    <a href="#ontwerp">Ontwerp</a>
   </li>
   <li>
-    <a href="#bouw">🏗️ Bouw</a>
+    <a href="#bouw">Bouw</a>
   </li>
   <li>
-    <a href="#integratie">🌍 Integratie</a>
+    <a href="#integratie">Integratie</a>
   </li>
   <li>
-    <a href="#test">🧪 Test</a>
+    <a href="#test">Test</a>
   </li>
 </ol>
 
