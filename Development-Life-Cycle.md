@@ -35,6 +35,8 @@ De Voorhoede bestaat 10 jaar hoeeerrrraaaaaa!!!🥳🎉. Hierom willen zij een p
 <img src="https://user-images.githubusercontent.com/47314813/212281008-80868264-96b8-4028-ad1a-923f874b3bdd.jpg" width="25%">
 <img src="https://user-images.githubusercontent.com/47314813/212281010-2b9bd4b3-f81c-43ab-ac4f-19bc9a76f45a.jpg" width="25%">
 <img src="https://user-images.githubusercontent.com/47314813/212281014-5b8c088c-7021-4d01-8a74-fa64ee3d9a8c.jpg" width="25%">
+<img src="https://user-images.githubusercontent.com/47314813/215063116-f6083f1e-287b-40b8-85e7-11e2a7001857.jpg" width="25%">
+
 
 
 <h2 id="bouw">🏗️ Bouw</h2>
